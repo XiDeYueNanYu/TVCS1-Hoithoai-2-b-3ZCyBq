@@ -1,0 +1,12 @@
+B2-b
+1:
+Anbe: Chào bà. Xin lỗi, tên bà là gì ạ?
+Cathy: Tôi là Cathy. Còn ông?
+Anbe: Tôi là Anbe. Rất vui được làm quen với bà.
+Cathy: Tôi cũng rất vui được gặp ông.
+2:
+David: Xin lỗi. Chị có phải là Kim Chi không?
+Kim Chi: Vâng. Tôi là Kim Chi. Còn anh, anh là Tony phải không?
+David: Không. Tôi không phải là Tony.
+Kim Chi: Anh tên là gì?
+David: Tôi tên là David.
